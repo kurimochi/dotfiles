@@ -1,0 +1,17 @@
+# Created by newuser for 5.9
+export EDITOR=nvim
+
+# history
+export HISTFILE=$HOME/.zsh_history
+export HISTSIZE=1000
+export SAVEHIST=100000
+
+# PATH
+export PATH=$PATH:$HOME/.cargo/bin
+
+# sheldon
+eval "$(sheldon source)"
+
+# starship
+eval "$(starship init zsh)"
+
